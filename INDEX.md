@@ -63,7 +63,7 @@ flowchart LR
 
 - [Первый сценарий за 5–10 минут](baza-znaniy/start-razrabotki/pervyy-scenariy-5-minut.md) — Quick Start
 - [Старт разработки](baza-znaniy/start-razrabotki.md)
-- [Онлайн-курсы и обучающие модули](online-kursy.md)
+- [Онлайн-курсы и обучающие модули](https://edu.bpmsoft.ru/online-kursy/)
 
 ### Старт разработки
   - **[Старт разработки](baza-znaniy/start-razrabotki.md)**
